@@ -1,0 +1,14 @@
+vendor
+node_modules
+.git
+.env
+.env.local
+.DS_Store
+__pycache__
+*.log
+.idea
+.vscode
+.cache
+dist
+build
+.docker
